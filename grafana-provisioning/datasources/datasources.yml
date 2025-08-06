@@ -1,0 +1,18 @@
+# /grafana-provisioning/datasources/datasources.yml
+
+apiVersion: 1
+
+datasources:
+  - name: 'Witcher PostgreSQL'
+    type: postgres
+    # URL de acesso interno na rede Docker
+    url: postgres:5432
+    user: postgres
+    # A senha é definida no docker-compose.yml
+    secureJsonData:
+      password: 'postgres'
+    jsonData:
+      sslmode: 'disable' # Conexão interna, não necessita SSL
+      postgresVersion: 16
+      timescaledb: false
+    editable: true

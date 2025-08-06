@@ -1,0 +1,31 @@
+# Environment variables
+# Nunca comente dados sensíveis!
+.env
+.env.*
+!.env.example
+
+# Docker
+# Ignorar arquivos de override locais
+docker-compose.override.yml
+
+# IDE and editor directories
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Node.js dependencies (caso um frontend/backend seja adicionado)
+node_modules/
+dist/
+build/
